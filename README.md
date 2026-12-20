@@ -1,6 +1,16 @@
 <h1 align="center">Alisa Lutish</h1>
-<p align="center"><strong>Unity Gameplay Programmer</strong></p>
-<p align="center">I build co-op games with physics-driven movement, interactive worlds, and multiplayer gameplay.</p>
+<p align="center"><strong>Unity Gameplay Programmer</strong><br>
+I build co-op games with physics-driven movement, interactive worlds and networked gameplay.</p>
+
+<p align="center"><a href="https://github.com/illo-alice/Archeo-showcase"><img src="./assets/archeo-gameplay.gif" width="620" alt="A shotgun blast stops a worm. A hand winch lifts a find up the shaft and the team earns 112 toward the quota."></a></p>
+
+<h2 align="center">Archeo</h2>
+<p align="center">A co-op excavation game about getting fragile treasure back through the tunnels you dig.<br>
+<strong>Deformable terrain &nbsp; · &nbsp; Multiplayer physics &nbsp; · &nbsp; Procedural caves</strong></p>
+<p align="center"><a href="https://github.com/illo-alice/Archeo-showcase"><strong>Watch the gameplay and explore the systems →</strong></a></p>
+
+## Development tools
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,cs,git,rider&theme=dark" height="42" alt="Unity, C#, Git and Rider" />
@@ -9,16 +19,6 @@
 <p align="center"><strong>Multiplayer</strong><br />
   <img src="./assets/fusion.png" width="43" height="43" alt="Photon Fusion 2" title="Photon Fusion 2" /> <img src="./assets/ngo.png" width="43" height="43" alt="Netcode for GameObjects" title="Netcode for GameObjects" /> <img src="./assets/purrnet.png" width="43" height="43" alt="PurrNet" title="PurrNet" /><br />
   Photon Fusion 2 · Netcode for GameObjects · PurrNet
-</p>
-
-## Featured project · Archeo
-
-**A co-op excavation game.** Dig artifacts out of deformable caves, haul them with a hand winch, and reach the extraction quota before the caves get the better of you.
-
-<p align="center">
-  <a href="https://github.com/illo-alice/Archeo-showcase"><img src="./assets/archeo-gameplay.gif" width="540" alt="Archeo gameplay: digging, cave creatures, and artifact extraction by hand winch" /></a>
-  <br />
-  <a href="https://github.com/illo-alice/Archeo-showcase">View project details →</a>
 </p>
 
 <p align="center"><strong>Unity Libraries</strong><br />
